@@ -3,7 +3,7 @@ const urlsToCache = [
     '/',
     '/index.html',
     '/manifest.json',
-    '/icon.jpg',
+    '/icon.png',
     '/logo.jpg'
 ];
 
