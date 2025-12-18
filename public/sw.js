@@ -1,4 +1,4 @@
-const CACHE_NAME = 'roots-and-co-v1';
+const CACHE_NAME = 'shriyan-dental-v1';
 const urlsToCache = [
     '/',
     '/index.html',

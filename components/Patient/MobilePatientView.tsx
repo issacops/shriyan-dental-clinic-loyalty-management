@@ -60,7 +60,7 @@ const MobilePatientView: React.FC<Props> = ({ currentUser, users, wallets, trans
    // In a real app, this would come from the backend linked to the patient's ID
    const activeTreatment = {
       title: "Invisalign® Journey",
-      provider: "Dr. Alda Davis",
+      provider: "Dr Viddulata Jagtap",
       startDate: "2023-10-01",
       totalSets: 24,
       currentSet: 4,
@@ -130,16 +130,16 @@ const MobilePatientView: React.FC<Props> = ({ currentUser, users, wallets, trans
             <div className="flex-1">
                {/* HTML Logo Recreation */}
                <div className="flex items-center gap-1 -ml-1">
-                  <span className="font-serif text-2xl font-semibold text-[#1c1917]">Roots</span>
+                  <span className="font-serif text-xl font-semibold text-[#1c1917]">Shriyan</span>
                   <div className="relative h-6 w-6 text-[#1c1917]">
                      <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="6" className="w-full h-full">
                         <path d="M30 20C20 20 10 30 10 45C10 55 15 60 15 70C15 85 5 90 5 95C5 98 15 100 25 90C30 92 35 95 50 95C65 95 70 92 75 90C85 100 95 98 95 95C95 80 85 75 85 60C85 50 90 45 90 35C90 20 80 10 70 20C60 10 55 15 50 20C45 15 40 10 30 20Z" strokeLinecap="round" strokeLinejoin="round" />
                         <path d="M30 20C40 30 40 50 50 60C60 50 60 30 70 20" strokeWidth="4" className="opacity-50" />
                      </svg>
                   </div>
-                  <span className="font-serif text-2xl font-semibold text-[#1c1917]">Co.</span>
+                  <span className="font-serif text-xl font-semibold text-[#1c1917]">Dental</span>
                </div>
-               <p className="text-[8px] font-bold text-[#78716c] tracking-[0.3em] uppercase ml-1 mt-0.5">Dentistry</p>
+               <p className="text-[8px] font-bold text-[#78716c] tracking-[0.3em] uppercase ml-1 mt-0.5">Clinic</p>
 
                <div className="flex items-center gap-2 mt-2 ml-1">
                   <h1 className="text-xl font-bold text-[#292524] tracking-tight font-sans">

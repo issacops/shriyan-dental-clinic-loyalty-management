@@ -194,15 +194,15 @@ const DesktopDoctorView: React.FC<Props> = ({
             <div className="p-8 pb-6 relative z-10">
                <div className="flex flex-col gap-1 mb-1">
                   <div className="flex items-center gap-2">
-                     <span className="font-serif text-3xl font-bold text-[#292524] tracking-tight">Roots</span>
+                     <span className="font-serif text-2xl font-bold text-[#292524] tracking-tight">Shriyan</span>
                      <div className="relative h-7 w-7 text-[#292524]">
                         <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="6" className="w-full h-full">
                            <path d="M30 20C20 20 10 30 10 45C10 55 15 60 15 70C15 85 5 90 5 95C5 98 15 100 25 90C30 92 35 95 50 95C65 95 70 92 75 90C85 100 95 98 95 95C95 80 85 75 85 60C85 50 90 45 90 35C90 20 80 10 70 20C60 10 55 15 50 20C45 15 40 10 30 20Z" strokeLinecap="round" strokeLinejoin="round" />
                         </svg>
                      </div>
-                     <span className="font-serif text-3xl font-bold text-[#292524] tracking-tight">Co.</span>
+                     <span className="font-serif text-2xl font-bold text-[#292524] tracking-tight">Dental</span>
                   </div>
-                  <p className="text-[10px] font-bold text-[#a8a29e] tracking-[0.3em] uppercase pl-1">Dentistry</p>
+                  <p className="text-[10px] font-bold text-[#a8a29e] tracking-[0.3em] uppercase pl-1">Clinic</p>
                </div>
                <div className="flex items-center gap-2 mt-4 ml-1">
                   <span className="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
@@ -252,7 +252,7 @@ const DesktopDoctorView: React.FC<Props> = ({
 
                <div className="mt-6 flex items-center gap-3 px-1">
                   <div className="h-10 w-10 bg-[#e7e5e4] rounded-full flex items-center justify-center text-[#57534e] font-bold border border-white">
-                     BC
+                     VJ
                   </div>
                   <div>
                      <p className="text-sm text-[#292524] font-bold">{currentUser.name}</p>

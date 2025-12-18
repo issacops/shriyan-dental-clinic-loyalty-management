@@ -49,7 +49,7 @@ export const INITIAL_USERS: User[] = [
   {
     id: 'doc-1',
     mobile: 'admin',
-    name: 'Dr. Bastin Cherian',
+    name: 'Dr Viddulata Jagtap',
     role: Role.ADMIN,
     lifetimeSpend: 0,
     currentTier: Tier.MEMBER,
